@@ -1,0 +1,45 @@
+{
+  "numbers": [
+    {"phrase":"zero","value":"0"},{"phrase":"one","value":"1"},{"phrase":"two","value":"2"},{"phrase":"three","value":"3"},
+    {"phrase":"four","value":"4"},{"phrase":"five","value":"5"},{"phrase":"six","value":"6"},{"phrase":"seven","value":"7"},
+    {"phrase":"eight","value":"8"},{"phrase":"nine","value":"9"},{"phrase":"ten","value":"10"},{"phrase":"eleven","value":"11"},
+    {"phrase":"twelve","value":"12"},{"phrase":"thirteen","value":"13"},{"phrase":"fourteen","value":"14"},{"phrase":"fifteen","value":"15"},
+    {"phrase":"sixteen","value":"16"},{"phrase":"seventeen","value":"17"},{"phrase":"eighteen","value":"18"},{"phrase":"nineteen","value":"19"},
+    {"phrase":"twenty","value":"20"},{"phrase":"thirty","value":"30"},{"phrase":"forty","value":"40"},{"phrase":"fifty","value":"50"},
+    {"phrase":"sixty","value":"60"},{"phrase":"seventy","value":"70"},{"phrase":"eighty","value":"80"},{"phrase":"ninety","value":"90"},
+    {"phrase":"hundred","value":"100"},{"phrase":"thousand","value":"1000"},
+
+    {"phrase":"нуль","value":"0"},{"phrase":"один","value":"1"},{"phrase":"одна","value":"1"},
+    {"phrase":"два","value":"2"},{"phrase":"дві","value":"2"},{"phrase":"три","value":"3"},
+    {"phrase":"чотири","value":"4"},{"phrase":"п'ять","value":"5"},{"phrase":"п’ять","value":"5"},
+    {"phrase":"шість","value":"6"},{"phrase":"сім","value":"7"},
+    {"phrase":"вісім","value":"8"},{"phrase":"дев'ять","value":"9"},{"phrase":"дев’ять","value":"9"},
+    {"phrase":"десять","value":"10"},{"phrase":"одинадцять","value":"11"},
+    {"phrase":"дванадцять","value":"12"},{"phrase":"тринадцять","value":"13"},
+    {"phrase":"чотирнадцять","value":"14"},{"phrase":"п'ятнадцять","value":"15"},{"phrase":"п’ятнадцять","value":"15"},
+    {"phrase":"шістнадцять","value":"16"},{"phrase":"сімнадцять","value":"17"},
+    {"phrase":"вісімнадцять","value":"18"},{"phrase":"дев'ятнадцять","value":"19"},{"phrase":"дев’ятнадцять","value":"19"},
+    {"phrase":"двадцять","value":"20"},{"phrase":"тридцять","value":"30"},
+    {"phrase":"сорок","value":"40"},{"phrase":"п'ятдесят","value":"50"},{"phrase":"п’ятдесят","value":"50"},
+    {"phrase":"шістдесят","value":"60"},{"phrase":"сімдесят","value":"70"},
+    {"phrase":"вісімдесят","value":"80"},{"phrase":"дев'яносто","value":"90"},{"phrase":"дев’яносто","value":"90"},
+    {"phrase":"сто","value":"100"},{"phrase":"двісті","value":"200"},{"phrase":"триста","value":"300"},
+    {"phrase":"чотириста","value":"400"},{"phrase":"п'ятсот","value":"500"},{"phrase":"п’ятсот","value":"500"},
+    {"phrase":"шістсот","value":"600"},{"phrase":"сімсот","value":"700"},
+    {"phrase":"вісімсот","value":"800"},{"phrase":"дев'ятсот","value":"900"},{"phrase":"дев’ятсот","value":"900"},
+    {"phrase":"тисяча","value":"1000"}
+  ],
+  "operators": [
+    {"phrase":"plus","value":"+"},{"phrase":"add","value":"+"},{"phrase":"minus","value":"-"},{"phrase":"subtract","value":"-"},
+    {"phrase":"multiply by","value":"*"},{"phrase":"multiplied by","value":"*"},{"phrase":"multiply","value":"*"},{"phrase":"times","value":"*"},
+    {"phrase":"divided by","value":"/"},{"phrase":"divide by","value":"/"},{"phrase":"divide","value":"/"},{"phrase":"over","value":"/"},
+    {"phrase":"point","value":"."},{"phrase":"dot","value":"."},{"phrase":"comma","value":"."},{"phrase":"percent","value":"%"},
+    {"phrase":"плюс","value":"+"},{"phrase":"мінус","value":"-"},
+    {"phrase":"помножити на","value":"*"},{"phrase":"помножити","value":"*"},
+    {"phrase":"множити на","value":"*"},{"phrase":"множити","value":"*"},
+    {"phrase":"поділити на","value":"/"},{"phrase":"поділити","value":"/"},
+    {"phrase":"ділити на","value":"/"},{"phrase":"ділити","value":"/"},
+    {"phrase":"крапка","value":"."},{"phrase":"кома","value":"."},
+    {"phrase":"відсоток","value":"%"},{"phrase":"відсотків","value":"%"},{"phrase":"відсотка","value":"%"}
+  ]
+}

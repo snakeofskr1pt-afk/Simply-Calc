@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simply Calc</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="standalone-page">
+  <!-- Компактний калькулятор знизу зліва -->
+  <main class="calc" aria-label="Simply Calc">
+    <header class="calc__top">
+      <div class="calc__brand">
+        <span class="calc__dot"></span>
+        <span class="calc__name">Simply Calc</span>
+      </div>
+      <div class="calc__hint" title="Клавіатура теж працює">9:16</div>
+    </header>
+
+    <section class="display" aria-live="polite">
+      <div class="display__expr" id="expr">&nbsp;</div>
+      <div class="display__value" id="value">0</div>
+    </section>
+
+    <section class="keys" aria-label="Кнопки калькулятора">
+      <button class="key key--muted" data-action="clear">C</button>
+      <button class="key key--muted" data-action="sign">+/-</button>
+      <button class="key key--muted" data-action="percent">%</button>
+      <button class="key key--op" data-action="op" data-op="/">÷</button>
+
+      <button class="key" data-action="digit" data-digit="7">7</button>
+      <button class="key" data-action="digit" data-digit="8">8</button>
+      <button class="key" data-action="digit" data-digit="9">9</button>
+      <button class="key key--op" data-action="op" data-op="*">×</button>
+
+      <button class="key" data-action="digit" data-digit="4">4</button>
+      <button class="key" data-action="digit" data-digit="5">5</button>
+      <button class="key" data-action="digit" data-digit="6">6</button>
+      <button class="key key--op" data-action="op" data-op="-">−</button>
+
+      <button class="key" data-action="digit" data-digit="1">1</button>
+      <button class="key" data-action="digit" data-digit="2">2</button>
+      <button class="key" data-action="digit" data-digit="3">3</button>
+      <button class="key key--op" data-action="op" data-op="+">+</button>
+
+      <button class="key key--wide" data-action="digit" data-digit="0">0</button>
+      <button class="key" data-action="dot">.</button>
+      <button class="key key--eq" data-action="equals">=</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

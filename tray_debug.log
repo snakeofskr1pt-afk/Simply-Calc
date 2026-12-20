@@ -1,0 +1,380 @@
+﻿15:27:57 START hook=True
+16:16:31 START hook=True
+16:23:34 START hook=True
+16:44:09 START hook=True
+16:44:14 HOTKEY id=1
+16:44:14 Open-Calc called
+16:44:14 HOTKEY id=1
+16:44:14 Open-Calc called
+16:44:15 HOTKEY id=1
+16:44:15 Open-Calc called
+16:44:15 HOTKEY id=1
+16:44:15 Open-Calc called
+16:44:18 HOTKEY id=3
+16:44:18 RECOGNIZERS: en-US,en-GB
+16:44:26 HEARD: Bob be a less than top
+16:44:26 EXPR: 
+16:44:26 RESULT: 
+16:44:26 NOTIFY voice : Heard: Bob be a less than top - could not calculate. Try: '12 plus 5'.
+16:51:13 START register=True,True,True fallback=False
+16:56:43 HOTKEY id=1
+16:56:43 Open-Calc called
+16:56:43 HOTKEY id=1
+16:56:43 Open-Calc called
+16:56:44 HOTKEY id=1
+16:56:44 Open-Calc called
+16:56:44 HOTKEY id=1
+16:56:44 Open-Calc called
+16:56:56 HOTKEY id=3
+16:56:57 RECOGNIZERS: en-US,en-GB
+16:57:05 HEARD: Dole last build
+16:57:05 EXPR: 
+16:57:05 RESULT: 
+16:57:05 NOTIFY voice : Heard: Dole last build - could not calculate. Try: '12 plus 5'.
+17:04:35 START register=True,True,True fallback=False
+17:11:21 HOTKEY id=1
+17:11:21 Open-Calc called
+17:12:44 START register=True,True,True fallback=False
+17:15:45 HOTKEY id=3
+17:15:45 RECOGNIZERS: en-US,en-GB
+17:15:45 GRAMMAR: math
+17:15:45 GRAMMAR: dictation fallback loaded
+17:15:52 HEARD: Bob Dole loss due
+17:15:52 EXPR: 
+17:15:52 RESULT: 
+17:15:52 NOTIFY voice : Heard: Bob Dole loss due - could not calculate. Try: '12 plus 5'.
+17:33:29 START register=True,True,True fallback=False
+17:38:12 HOTKEY id=1
+17:38:12 Open-Calc called
+17:38:14 HOTKEY id=1
+17:38:14 Open-Calc called
+17:38:21 HOTKEY id=2
+17:38:21 Screen selection called
+17:38:25 Rect: 314,300 199x29
+17:38:25 OCR: twelve divided by four .
+17:38:25 NOTIFY ocr : Could not find a math expression in the selected area.
+17:38:36 HOTKEY id=2
+17:38:36 Screen selection called
+17:38:39 Selection cancelled
+17:38:41 HOTKEY id=3
+17:38:41 RECOGNIZERS: en-US,en-GB
+17:38:42 GRAMMAR: math
+17:38:48 HEARD: 
+17:38:48 NOTIFY voice : Did not hear anything. Say e.g. two plus two.
+17:39:25 HOTKEY id=3
+17:39:25 RECOGNIZERS: en-US,en-GB
+17:39:25 GRAMMAR: math
+17:39:31 HEARD: 
+17:42:21 HOTKEY id=1
+17:42:21 Open-Calc called
+17:42:23 HOTKEY id=1
+17:42:23 Open-Calc called
+17:49:13 START register=True,True,True fallback=False
+17:51:39 HOTKEY id=3
+17:51:39 RECOGNIZERS: en-US,en-GB
+17:51:40 GRAMMAR: math
+17:51:46 HEARD: 
+17:51:46 NOTIFY voice : Did not hear anything. Say e.g. two plus two.
+18:05:29 HOTKEY id=3
+18:05:29 RECOGNIZERS: en-US,en-GB
+18:05:29 GRAMMAR: math
+18:05:35 HEARD: 
+18:05:35 NOTIFY voice : Did not hear anything. Say e.g. two plus two.
+18:05:42 HOTKEY id=3
+18:05:42 RECOGNIZERS: en-US,en-GB
+18:05:42 GRAMMAR: math
+18:05:46 HEARD: 
+18:05:49 HOTKEY id=3
+18:05:49 RECOGNIZERS: en-US,en-GB
+18:05:50 GRAMMAR: math
+18:05:54 HEARD: 
+19:04:00 HOTKEY id=1
+19:04:00 Open-Calc called
+19:04:01 HOTKEY id=1
+19:04:01 Open-Calc called
+19:04:02 HOTKEY id=1
+19:04:02 Open-Calc called
+19:04:04 HOTKEY id=1
+19:04:04 Open-Calc called
+19:05:04 HOTKEY id=3
+19:05:04 RECOGNIZERS: en-US,en-GB
+19:05:04 GRAMMAR: math
+19:05:07 HEARD: 
+19:05:07 NOTIFY voice : Did not hear anything. Say e.g. two plus two.
+19:05:11 HOTKEY id=3
+19:05:11 RECOGNIZERS: en-US,en-GB
+19:05:11 GRAMMAR: math
+19:05:16 HEARD: 
+19:05:21 HOTKEY id=3
+19:05:21 RECOGNIZERS: en-US,en-GB
+19:05:21 GRAMMAR: math
+19:05:25 HEARD: 0 plus two
+19:05:25 EXPR: 0 + 2
+19:05:26 RESULT: 2
+19:05:38 HOTKEY id=3
+19:05:38 RECOGNIZERS: en-US,en-GB
+19:05:38 GRAMMAR: math
+19:05:44 HEARD: 
+19:05:44 NOTIFY voice : Did not hear anything. Say e.g. two plus two.
+19:05:49 HOTKEY id=3
+19:05:49 RECOGNIZERS: en-US,en-GB
+19:05:50 GRAMMAR: math
+19:05:55 HEARD: 
+19:05:59 HOTKEY id=3
+19:05:59 RECOGNIZERS: en-US,en-GB
+19:05:59 GRAMMAR: math
+19:06:06 HEARD: 
+19:06:10 HOTKEY id=3
+19:06:10 RECOGNIZERS: en-US,en-GB
+19:06:10 GRAMMAR: math
+19:06:16 HEARD: 100 plus one
+19:06:16 EXPR: 100 + 1
+19:06:16 RESULT: 101
+19:06:36 HOTKEY id=3
+19:06:36 RECOGNIZERS: en-US,en-GB
+19:06:36 GRAMMAR: math
+19:06:42 HEARD: one plus one
+19:06:42 EXPR: 1 + 1
+19:06:42 RESULT: 2
+19:06:46 HOTKEY id=3
+19:06:46 RECOGNIZERS: en-US,en-GB
+19:06:46 GRAMMAR: math
+19:06:53 HEARD: 
+19:06:53 NOTIFY voice : Did not hear anything. Say e.g. two plus two.
+19:06:56 HOTKEY id=3
+19:06:56 RECOGNIZERS: en-US,en-GB
+19:06:56 GRAMMAR: math
+19:07:00 HEARD: 
+19:07:02 HOTKEY id=3
+19:07:02 RECOGNIZERS: en-US,en-GB
+19:07:02 GRAMMAR: math
+19:07:05 HEARD: 
+19:07:07 HOTKEY id=3
+19:07:07 RECOGNIZERS: en-US,en-GB
+19:07:07 GRAMMAR: math
+19:07:09 HEARD: one
+19:07:09 EXPR: 1
+19:07:09 RESULT: 1
+19:07:12 HOTKEY id=3
+19:07:12 RECOGNIZERS: en-US,en-GB
+19:07:12 GRAMMAR: math
+19:07:15 HEARD: 
+19:07:15 NOTIFY voice : Did not hear anything. Say e.g. two plus two.
+19:07:21 HOTKEY id=3
+19:07:21 RECOGNIZERS: en-US,en-GB
+19:07:21 GRAMMAR: math
+19:07:25 HEARD: 0 multiply 0
+19:07:25 EXPR: 0 * 0
+19:07:25 RESULT: 0
+19:07:35 HOTKEY id=3
+19:07:35 RECOGNIZERS: en-US,en-GB
+19:07:35 GRAMMAR: math
+19:07:38 HEARD: 
+19:07:39 NOTIFY voice : Did not hear anything. Say e.g. two plus two.
+19:07:40 HOTKEY id=3
+19:07:40 RECOGNIZERS: en-US,en-GB
+19:07:40 GRAMMAR: math
+19:07:45 HEARD: 
+19:07:48 HOTKEY id=3
+19:07:48 RECOGNIZERS: en-US,en-GB
+19:07:48 GRAMMAR: math
+19:07:54 HEARD: 
+19:07:56 HOTKEY id=3
+19:07:56 RECOGNIZERS: en-US,en-GB
+19:07:56 GRAMMAR: math
+19:08:00 HEARD: 
+19:08:02 HOTKEY id=3
+19:08:02 RECOGNIZERS: en-US,en-GB
+19:08:02 GRAMMAR: math
+19:08:07 HEARD: six percent 0 plus 67
+19:08:07 EXPR: 6 % 0 + 67
+19:08:07 RESULT: 
+19:08:09 HOTKEY id=3
+19:08:09 RECOGNIZERS: en-US,en-GB
+19:08:09 GRAMMAR: math
+19:08:13 HEARD: 
+19:08:18 HOTKEY id=3
+19:08:18 RECOGNIZERS: en-US,en-GB
+19:08:18 GRAMMAR: math
+19:08:25 HEARD: 
+19:08:32 HOTKEY id=3
+19:08:32 RECOGNIZERS: en-US,en-GB
+19:08:32 GRAMMAR: math
+19:08:38 HEARD: 
+19:08:39 HOTKEY id=3
+19:08:39 RECOGNIZERS: en-US,en-GB
+19:08:39 GRAMMAR: math
+19:08:46 HEARD: 
+19:08:46 NOTIFY voice : Did not hear anything. Say e.g. two plus two.
+19:08:47 HOTKEY id=3
+19:08:47 RECOGNIZERS: en-US,en-GB
+19:08:48 GRAMMAR: math
+19:08:52 HEARD: 
+19:09:01 HOTKEY id=3
+19:09:01 RECOGNIZERS: en-US,en-GB
+19:09:01 GRAMMAR: math
+19:09:06 HEARD: 
+19:14:20 START register=True,True,True fallback=False
+19:27:38 START register=True,True,True fallback=False
+19:29:10 HOTKEY id=3
+19:29:11 ENGINE: whisper
+19:29:16 RECORDED: 5 sec
+19:29:20 WHISPER: [BLANK_AUDIO]
+19:29:20 WHISPER stderr: read_audio_data: reading audio data from 'C:\Users\38096\AppData\Local\Temp\simplycalc-voice-70341786401b404e91e0106c52d94a0c.wav' ... read_audio_data: trying to decode with miniaudio
+19:29:20 HEARD: [BLANK_AUDIO]
+19:29:20 EXPR: 
+19:29:20 RESULT: 
+19:29:20 NOTIFY voice : Heard: [BLANK_AUDIO] - could not calculate. Try: '12 plus 5'.
+19:29:24 HOTKEY id=3
+19:29:24 ENGINE: whisper
+19:29:29 RECORDED: 5 sec
+19:29:33 WHISPER: 2 plus 2.
+19:29:33 WHISPER stderr: read_audio_data: reading audio data from 'C:\Users\38096\AppData\Local\Temp\simplycalc-voice-955d1aa12c7046ee94e5c17051bd1f9e.wav' ... read_audio_data: trying to decode with miniaudio
+19:29:33 HEARD: 2 plus 2.
+19:29:33 EXPR: 2 + 2
+19:29:33 RESULT: 4
+19:29:37 HOTKEY id=3
+19:29:37 ENGINE: whisper
+19:29:42 RECORDED: 5 sec
+19:29:46 WHISPER: 607, multiply 607.
+19:29:46 WHISPER stderr: read_audio_data: reading audio data from 'C:\Users\38096\AppData\Local\Temp\simplycalc-voice-ca251fd63ecf4354b4b12a272c649b88.wav' ... read_audio_data: trying to decode with miniaudio
+19:29:46 HEARD: 607, multiply 607.
+19:29:46 EXPR: 607 * 607
+19:29:46 RESULT: 368449
+19:30:13 HOTKEY id=3
+19:30:13 ENGINE: whisper
+19:30:18 RECORDED: 5 sec
+19:30:22 WHISPER: ╨Ю╨╣ ╨▒╨╗╨╕╨╜. ╨Р ╨▒╤О-╨▒╤О-╨▒╤О!
+19:30:22 WHISPER stderr: read_audio_data: reading audio data from 'C:\Users\38096\AppData\Local\Temp\simplycalc-voice-d326ca5c1f8541fcade3fd472274bd26.wav' ... read_audio_data: trying to decode with miniaudio
+19:30:22 HEARD: ╨Ю╨╣ ╨▒╨╗╨╕╨╜. ╨Р ╨▒╤О-╨▒╤О-╨▒╤О!
+19:30:22 EXPR: . - -
+19:30:22 RESULT: 
+19:30:23 NOTIFY voice : Heard: ╨Ю╨╣ ╨▒╨╗╨╕╨╜. ╨Р ╨▒╤О-╨▒╤О-╨▒╤О! - could not calculate. Try: '12 plus 5'.
+19:30:31 HOTKEY id=2
+19:30:31 Screen selection called
+19:30:38 Rect: 344,346 199x19
+19:30:39 OCR: 20 — 16 +4+3 x (2 + 6)
+19:30:47 HOTKEY id=2
+19:30:47 Screen selection called
+19:30:55 Rect: 338,342 130x29
+19:30:55 OCR: 20 — 16 +4 + 3
+19:31:10 HOTKEY id=2
+19:31:10 Screen selection called
+19:31:15 Rect: 340,345 130x22
+19:31:15 OCR: 20 — 16+4 + 3
+19:31:23 HOTKEY id=2
+19:31:23 Screen selection called
+19:31:28 Rect: 243,433 51x25
+19:31:28 OCR: 
+19:31:28 NOTIFY ocr : Could not find a math expression in the selected area.
+19:31:31 HOTKEY id=2
+19:31:31 Screen selection called
+19:31:34 Rect: 244,432 48x26
+19:31:34 OCR: 2+6
+19:31:38 HOTKEY id=2
+19:31:38 Screen selection called
+19:31:42 Rect: 341,341 127x26
+19:31:42 OCR: 20 — 16 + + 3
+19:31:46 HOTKEY id=2
+19:31:46 Screen selection called
+19:31:50 Rect: 245,434 46x31
+19:31:50 OCR: 
+19:31:50 NOTIFY ocr : Could not find a math expression in the selected area.
+19:31:52 HOTKEY id=2
+19:31:52 Screen selection called
+19:31:52 Selection cancelled
+19:31:54 HOTKEY id=2
+19:31:54 Screen selection called
+19:31:58 Rect: 240,436 53x21
+19:31:58 OCR: , 2+6
+19:32:01 HOTKEY id=2
+19:32:01 Screen selection called
+19:32:05 Rect: 457,476 54x21
+19:32:06 OCR: 
+19:32:06 NOTIFY ocr : Could not find a math expression in the selected area.
+19:32:12 HOTKEY id=2
+19:32:12 Screen selection called
+19:32:19 Rect: 488,515 95x27
+19:32:19 OCR: 20 - 4 + 24
+19:32:29 HOTKEY id=2
+19:32:29 Screen selection called
+19:32:33 Rect: 453,473 87x27
+19:32:33 OCR: 16+4=4
+19:32:51 START register=True,True,True fallback=False
+19:32:54 HOTKEY id=1
+19:32:54 Open-Calc called
+19:33:05 HOTKEY id=3
+19:33:05 ENGINE: whisper
+19:33:10 RECORDED: 5 sec
+19:33:13 WHISPER: 12 plus 12.
+19:33:13 WHISPER stderr: read_audio_data: reading audio data from 'C:\Users\38096\AppData\Local\Temp\simplycalc-voice-e9d56c1a993749a6bff990cdd8d08b3e.wav' ... read_audio_data: trying to decode with miniaudio
+19:33:13 HEARD: 12 plus 12.
+19:33:14 EXPR: 12 + 12
+19:33:14 RESULT: 24
+19:33:56 START register=True,True,True fallback=False
+19:34:03 HOTKEY id=1
+19:34:03 Open-Calc called
+19:35:26 HOTKEY id=2
+19:35:26 Screen selection called
+19:35:32 Rect: 244,437 50x23
+19:35:32 OCR: 2+6
+19:35:45 HOTKEY id=2
+19:35:45 Screen selection called
+19:35:51 Rect: 338,345 218x23
+19:35:51 OCR: 20 - 16+4+3 x (2 + 6) =
+19:36:04 HOTKEY id=3
+19:36:04 ENGINE: whisper
+19:36:09 RECORDED: 5 sec
+19:36:13 WHISPER: ├й escutado. 12+12.
+19:36:13 WHISPER stderr: read_audio_data: reading audio data from 'C:\Users\38096\AppData\Local\Temp\simplycalc-voice-aaf5f7800d1343c79fa97982271761ac.wav' ... read_audio_data: trying to decode with miniaudio
+19:36:13 HEARD: ├й escutado. 12+12.
+19:36:13 EXPR: . 12+12
+19:36:13 RESULT: 
+19:36:13 NOTIFY voice : Heard: ├й escutado. 12+12. - could not calculate. Try: '12 plus 5'.
+19:36:21 HOTKEY id=3
+19:36:21 ENGINE: whisper
+19:36:26 RECORDED: 5 sec
+19:36:30 WHISPER: Welv plus welv.
+19:36:30 WHISPER stderr: read_audio_data: reading audio data from 'C:\Users\38096\AppData\Local\Temp\simplycalc-voice-dbdad7dafd124ec0b88baba719b73381.wav' ... read_audio_data: trying to decode with miniaudio
+19:36:30 HEARD: Welv plus welv.
+19:36:30 EXPR: +
+19:36:30 RESULT: 
+19:36:33 HOTKEY id=3
+19:36:33 ENGINE: whisper
+19:36:38 RECORDED: 5 sec
+19:36:42 WHISPER: Valve + Valve
+19:36:42 WHISPER stderr: read_audio_data: reading audio data from 'C:\Users\38096\AppData\Local\Temp\simplycalc-voice-cd0a740c2bfd49efba9f6a6620f837ca.wav' ... read_audio_data: trying to decode with miniaudio
+19:36:42 HEARD: Valve + Valve
+19:36:42 EXPR: +
+19:36:42 RESULT: 
+19:36:44 HOTKEY id=3
+19:36:44 ENGINE: whisper
+19:36:49 RECORDED: 5 sec
+19:36:52 WHISPER: 20 + 20
+19:36:52 WHISPER stderr: read_audio_data: reading audio data from 'C:\Users\38096\AppData\Local\Temp\simplycalc-voice-0d7b0ed937a846beacc3378a0d255114.wav' ... read_audio_data: trying to decode with miniaudio
+19:36:52 HEARD: 20 + 20
+19:36:52 EXPR: 20 + 20
+19:36:52 RESULT: 40
+19:37:55 HOTKEY id=1
+19:37:55 Open-Calc called
+19:38:06 HOTKEY id=3
+19:38:06 ENGINE: whisper
+19:38:11 RECORDED: 5 sec
+19:38:15 WHISPER stderr: read_audio_data: reading audio data from 'C:\Users\38096\AppData\Local\Temp\simplycalc-voice-3d95258861a148c0a178efd934bafd73.wav' ... read_audio_data: trying to decode with miniaudio
+19:38:15 HEARD: 
+19:38:15 NOTIFY voice : Did not hear anything. Say e.g. two plus two. Whisper returned no text
+19:38:15 HOTKEY id=2
+19:38:15 Screen selection called
+19:38:18 Rect: 1375,338 313x163
+19:38:18 OCR: ply Cacl
+19:38:18 NOTIFY ocr : Could not find a math expression in the selected area.
+19:46:09 START register=True,True,True fallback=False
+19:48:21 START register=True,True,True fallback=False
+19:48:26 HOTKEY id=3
+19:48:26 ENGINE: whisper
+19:48:32 RECORDED: 5 sec
+19:48:35 WHISPER: 2 + 2
+19:48:35 WHISPER stderr: read_audio_data: reading audio data from 'C:\Users\38096\AppData\Local\Temp\simplycalc-voice-1f248f66c863422cb3cbb79b3e73e22c.wav' ... read_audio_data: trying to decode with miniaudio
+19:48:35 HEARD: 2 + 2
+19:48:35 EXPR: 2 + 2
+19:48:35 RESULT: 4
